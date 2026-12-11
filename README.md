@@ -10,3 +10,5 @@ The project includes:
 4. Training AI Stock Market prediction models
 5. Testing accuracy of models with added sentiment feature
 6. Conclusion and more research opportunities
+
+<img width="904" height="508" alt="image" src="https://github.com/user-attachments/assets/86d1469c-e975-4895-87cd-b9f3e381aac0" />
